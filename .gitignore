@@ -1,0 +1,43 @@
+# Go build outputs (at any project depth)
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Generated coverage and profiling output
+coverage/
+coverage.out
+coverage.txt
+coverage.html
+*.coverprofile
+*.prof
+*.pprof
+
+# Local Go workspaces; projects remain independent by default
+go.work
+go.work.sum
+
+# Keep go.mod and go.sum tracked for each project.
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local environment files; keep example configuration trackable
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Operating system metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
